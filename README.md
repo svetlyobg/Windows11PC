@@ -5,15 +5,15 @@ Windows11PC
 
 | Артикул       | Описание                                       | Цена    | Бележки                                            |
 | :------------ | :--------------------------------------------- | ------: | :------------------------------------------------- |
-| Кутия         | [ASUS A31 PLUS ARGB GPLAY Edition](https://gplay.bg/asus-a31-plus-argb-gplay-edition-2)               | 200     | ATX, съвместима с дъното и има място за 360 мм воден охладител и дълги видеокарти |
-| Дънна платка  | [ASUS ROG STRIX B850-A GAMING WIFI](https://gplay.bg/asus-rog-strix-b850-a-gaming-wifi)                      | 521     | може и без УиФи, ВИРТУАЛИЗАЦИЯ + Bluetooth                                   |
+| Кутия         | [ASUS A31 PLUS ARGB GPLAY Edition](https://gplay.bg/asus-a31-plus-argb-gplay-edition-2)               | 200  / ЧП 170   | ATX, съвместима с дъното и има място за 360 мм воден охладител и дълги видеокарти |
+| Дънна платка  | [ASUS ROG STRIX B850-A GAMING WIFI](https://gplay.bg/asus-rog-strix-b850-a-gaming-wifi)                      | 521 / ЧП 450    | може и без УиФи, ВИРТУАЛИЗАЦИЯ + Bluetooth                                   |
 | Процесор      | [AMD Ryzen 5 9600 Tray](https://gplay.bg/amd-ryzen-5-9600-tray)                          | 415     | Поддържа се от сокет AM5 и чипсет B850, ВИРТУАЛИЗАЦИЯ!            |
-| Охладител     | [ASUS Prime LC 360 ARGB White Edition](https://gplay.bg/asus-prime-lc-360-argb-white-edition)           | 644     | Дънната платка има AM5 сокет, а охладителят поддържа AM5 |
+| Охладител     | [ASUS Prime LC 360 ARGB White Edition](https://gplay.bg/asus-prime-lc-360-argb-white-edition)           | 644 / ЧП 260    | Дънната платка има AM5 сокет, а охладителят поддържа AM5 |
 | ~~Въздушен охладител~~ | ~~[Arctic Freezer 36 A-RGB (White)](https://gplay.bg/arctic-freezer-36-a-rgb-white)~~ | ~~89~~ | ~~Въздушен, бял, за AM5~~ |
-| Памет         | 2 x [Kingston FURY Beast White 32GB (2x16GB) 6000MT/s DDR5](https://gplay.bg/kingston-fury-beast-white-32gb-2x16gb-6000mhz-2)  | 452     | Дънната платка поддържа DDR5 до 8000+ MT/s (OC) и има EXPO/AEMP профили |
-| SSD           | [Samsung 990 EVO Plus 2TB](https://gplay.bg/samsung-990-evo-plus-2tb)                       | 272     | PCIe 4.0 NVMe M.2 2280                            |
+| Памет         | 2 x [Kingston FURY Beast White 32GB (2x16GB) 6000MT/s DDR5](https://gplay.bg/kingston-fury-beast-white-32gb-2x16gb-6000mhz-2)  | 452 / ЧП 409     | Дънната платка поддържа DDR5 до 8000+ MT/s (OC) и има EXPO/AEMP профили |
+| SSD           | [Samsung 990 EVO Plus 2TB](https://gplay.bg/samsung-990-evo-plus-2tb)                       | 272  / ЧП 292   | PCIe 4.0 NVMe M.2 2280                            |
 | Видеокарта    |                                                | 0       | Ще си ползвам старата за сега, GTX 1070 около 27 см дълга, кутията поддържа до ~34 см, така че ще се побере без проблем |
-| Захранване    | [ASUS TUF Gaming 1000W Gold White Edition](https://gplay.bg/asus-tuf-gaming-1000w-gold-white-edition)       | 379     |                                                   |
+| Захранване    | [ASUS TUF Gaming 1000W Gold White Edition](https://gplay.bg/asus-tuf-gaming-1000w-gold-white-edition)       | 379 / ЧП  340    |                                                   |
 | Операционна система   | [Windows 11 Pro x64 Български RETAIL- (FPP или ESD)](https://plasico.bg/software/operatsionni-sistemi/filter-151019)              | 442     | Може би от Emag                                                  |
 | Външен диск   | SLP-HDD-A66-2TB-BL                             | 179     | USB 3.2 Gen 2 / USB-A or USB-C                                     |
 | DVD/BluRay    | DVD-RW-LG-GP57ES40                             | 69      |                                                   |
